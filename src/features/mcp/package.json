@@ -1,0 +1,1 @@
+{"name":"st-cli-mcp-additive","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"test":"node --test","check":"node --check client.js && node --check registry.js && node --check windows-cleanup.js && node --check confirmation.js && node --check lifecycle.js && node --check errors.js && node --test"}}
