@@ -1,0 +1,29 @@
+{
+  "name": "@amartools/st-cli",
+  "version": "1.5.21-dev",
+  "description": "Self-hosted OpenAI-compatible terminal agent for Linux and Termux",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "st-cli": "bin/st-cli.js",
+    "st": "bin/st-cli.js"
+  },
+  "scripts": {
+    "start": "node bin/st-cli.js",
+    "test": "node --test",
+    "lint": "node scripts/check.mjs",
+    "check": "npm run lint && npm test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "ai",
+    "agent",
+    "terminal",
+    "termux",
+    "tui",
+    "openai-compatible"
+  ]
+}
