@@ -1,0 +1,11 @@
+{
+  "name": "st-cli-provider-wip",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --check store.js && node --check transport.js && node --test"
+  }
+}
