@@ -1,0 +1,22 @@
+{
+  "baseUrl": "https://api.openai.com/v1",
+  "model": "REPLACE_WITH_YOUR_MODEL",
+  "workspace": "/CHANGE/TO/AN/EXISTING/DIRECTORY",
+  "allowExec": false,
+  "allowRoot": false,
+  "rootMethod": "su",
+  "commandTimeoutMs": 30000,
+  "apiTimeoutMs": 90000,
+  "maxSteps": 8,
+  "telegram": {
+    "enabled": false,
+    "allowExec": false,
+    "allowedUserIds": []
+  },
+  "media": {
+    "transcriptionModel": "",
+    "ttsModel": "",
+    "ttsVoice": "alloy",
+    "telegramVoiceReplies": false
+  }
+}
