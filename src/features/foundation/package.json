@@ -1,0 +1,11 @@
+{
+  "name": "st-cli-v12-portable-foundation",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check plan-mode.js && node --check input-keys.js && node --check theme.js && node --check test/foundation.test.js",
+    "check": "npm run lint && npm test"
+  }
+}
